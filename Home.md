@@ -1,20 +1,22 @@
 ## Terminology
 [provisioning vs deployment](https://codefol.io/posts/deployment-versus-provisioning-versus-orchestration/)
 
-## Environment variables (Bash Scripting)
-1. 
+## 1. Environment variables (Bash Scripting)
+1. Secrets
 
-## Docker Containers
-1.
-2.
+## 2. React/Django Containers (Docker)
+1. React
+2. Django
 3.
 
-## Provisioning AWS Resources (Terraform)
-1. ECS-Tasks-Services-Clusters
+## 3. Provisioning AWS Resources (Terraform)
+1. Networking
+2. ECS-Tasks-Services-Clusters
+3. Security
 
-## Automated Code formatter/Checker (Git pre-commit hooks)
+## 4. Automated Code formatter/Checker (Git pre-commit hooks)
 1. isort/black/flake8: code formatting and checking based on pep8 standard
 
-## Deployment to AWS Resources (CircleCI)
+## 5. Deployment to AWS Resources (CircleCI)
 1. Push container to ECR
 2. Start ECS Service
