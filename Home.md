@@ -6,7 +6,7 @@
 1. meld
 2. brew
 3. pyenv
-4.
+4. alfred
 5.
 
 ## 1. Environment variables (Bash Scripting)
@@ -25,6 +25,6 @@
 ## 4. Automated Code formatter/Checker (Git pre-commit hooks)
 1. isort/black/flake8: code formatting and checking based on pep8 standard
 
-## 5. Deployment to AWS Resources (CircleCI)
+## 5. CI/CD (CircleCI)
 1. Push container to ECR
 2. Start ECS Service
