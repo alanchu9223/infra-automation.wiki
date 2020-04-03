@@ -3,6 +3,9 @@
 
 # Docker Containers
 
-# Provisioning Infrastructure
+# AutomatedProvisioning AWS Resources
+1. ECS-Tasks-Services-Clusters
 
-# Deploy to Infrastructure
+# Automated Deployment to Infrastructure
+1. Push to infrastructure
+2. 
