@@ -2,7 +2,7 @@
 ### Terminology
 1. [provisioning vs deployment](https://codefol.io/posts/deployment-versus-provisioning-versus-orchestration/)
 
-### Tools to work faster
+### Productivity Tools (Mac-OSX)
 1. meld
 2. brew
 3. pyenv
