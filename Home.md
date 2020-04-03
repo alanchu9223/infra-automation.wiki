@@ -1,5 +1,13 @@
-## Terminology
-[provisioning vs deployment](https://codefol.io/posts/deployment-versus-provisioning-versus-orchestration/)
+## General information
+### Terminology
+1. [provisioning vs deployment](https://codefol.io/posts/deployment-versus-provisioning-versus-orchestration/)
+
+### Tools to work faster
+1. meld
+2. brew
+3. pyenv
+4.
+5.
 
 ## 1. Environment variables (Bash Scripting)
 1. Secrets
