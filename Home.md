@@ -25,6 +25,6 @@
 ## 4. Automated Code formatter/Checker (Git pre-commit hooks)
 1. isort/black/flake8: code formatting and checking based on pep8 standard
 
-## 5. CI/CD (CircleCI)
+## 5. CI/CD - Build Test Deploy (CircleCI)
 1. Push container to ECR
 2. Start ECS Service
